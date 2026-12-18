@@ -1,0 +1,5 @@
+_audit/
+index.html.txt
+.netlifyignore
+netlify.toml
+_headers

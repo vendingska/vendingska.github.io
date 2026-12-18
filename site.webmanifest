@@ -1,0 +1,22 @@
+{
+  "name": "УНИ СКА ЕООД",
+  "short_name": "УНИ СКА",
+  "description": "Безплатно поставяне и обслужване на вендинг машини в София и Костинброд.",
+  "lang": "bg",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f5ef",
+  "theme_color": "#24654e",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
